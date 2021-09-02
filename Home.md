@@ -1,3 +1,3 @@
 Welcome to the komodo wiki!
 
-- [Threading]
+- [Threading](Threading-and-Locking-in-Komodo)
